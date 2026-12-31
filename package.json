@@ -1,0 +1,14 @@
+{
+  "name": "visk-shop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@fontsource-variable/commissioner": "^6.0.2",
+    "@fontsource-variable/vollkorn": "^6.0.2",
+    "esbuild": "^0.28.2"
+  }
+}

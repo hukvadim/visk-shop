@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Віск, чотири свічки ручної роботи</title>
+<meta name="description" content="Обери свічку за спогадом: ліс після роботи, тепла кухня, відчинене вікно чи тиша. Навчальний магазин на одну сторінку.">
+<meta name="theme-color" content="#1d4337"><meta property="og:title" content="Віск, чотири свічки ручної роботи"><meta property="og:description" content="Обери не запах, а спогад."><meta property="og:image" content="https://hukvadim.github.io/visk-shop/og.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="preload" href="fonts/vollkorn-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="module" src="main.js"></script></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="glass"><stop stop-color="#180e0d"/><stop offset=".12" stop-color="#693821"/><stop offset=".22" stop-color="#985c37"/><stop offset=".32" stop-color="#623018"/><stop offset=".81" stop-color="#301612"/><stop offset=".95" stop-color="#522813"/><stop offset="1" stop-color="#1b100e"/></linearGradient><radialGradient id="glow"><stop stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient><linearGradient id="lid"><stop/><stop offset=".24" stop-color="#39383a"/><stop offset=".75" stop-color="#111"/><stop offset="1" stop-color="#222"/></linearGradient></defs></svg>
+<header><b>Віск</b><h1>Обери не запах, а спогад</h1></header>
+<main>
+<ul id="shelf" aria-label="Чотири свічки"></ul>
+<section class="order" id="kasa"><div class="slip"><h2>Твоя посилка</h2>
+<p id="empty">Поки порожньо. Обери свічку вгорі, і вона з’явиться тут.</p>
+<div class="cols" id="order"><div><ul id="lines"></ul><dl><dt>Доставка поштою</dt><dd id="ship"></dd><dt class="sum">Разом</dt><dd class="sum" id="pay"></dd></dl><p id="free" aria-live="polite"></p></div>
+<div><p class="date" aria-live="polite">Відправимо в п’ятницю <b id="when" tabindex="-1"></b></p><p id="why"></p>
+<form id="form"><label for="who">Як тебе звати<input id="who" required maxlength="60" autocomplete="off"></label><label for="where">Місто й відділення пошти<input id="where" required maxlength="120" autocomplete="off"></label><button class="go">Замовити</button><p class="small">Оплати на сайті немає. Соломія напише сама й домовиться про все.</p></form></div></div></div></section>
+<section class="care"><svg viewBox="0 0 200 300" aria-hidden="true"><path d="M100 10c44 62 60 92 60 128a60 60 0 0 1-120 0c0-36 18-66 60-128Z" fill="#e9a23b"/><path d="M100 84c22 32 30 46 30 64a30 30 0 0 1-60 0c0-18 8-32 30-64Z" fill="#fff4cf"/><path d="M100 160v66" stroke="#0d0605" stroke-width="9" stroke-linecap="round"/><path d="M0 226h200v74H0Z" fill="#f4ead7"/></svg>
+<div><h2>Перший вечір найважливіший</h2><p>Дай свічці погоріти дві години. Тоді віск розтане рівно, і далі вона горітиме без ямки посередині.</p><p>Перед кожним разом підрізай гніт до 5 мм. Не лишай вогонь без нагляду, став подалі від дітей і штор.</p></div></section>
+</main>
+<div id="bar"><p><strong id="bar-sum"></strong><span id="bar-when"></span></p><a class="go" href="#kasa">До посилки</a></div>
+<dialog id="done" aria-labelledby="done-h"><h2 id="done-h">Записали</h2><p id="done-text"></p><form method="dialog"><button class="go">Добре</button></form></dialog>
+<footer><span>Навчальна робота. Майстерня вигадана. Сьогодні в магазині завжди понеділок, 4 січня.</span><a href="https://github.com/hukvadim/visk-shop">Код на GitHub</a></footer>
+</body></html>
